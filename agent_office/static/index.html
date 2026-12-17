@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Office</title>
+<link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <div class="shell nav">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="38" height="38" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="#292537" d="M6 2h20v3h3v3h2v17h-3v3h-3v3H7v-3H4v-3H1V8h2V5h3z"/>
+        <path fill="#8d77f8" d="M7 4h18v3h2v2h2v14h-3v3h-3v2H9v-2H6v-3H3V9h2V7h2z"/>
+        <path fill="#c3adff" d="M7 4h18v3H7V9H5V7h2z"/>
+        <path fill="#28263c" d="M7 11h18v2h2v8h-2v2H7v-2H5v-8h2z"/>
+        <path fill="#aeffd4" d="M10 14h3v5h-3zm9 0h3v5h-3z"/>
+      </svg>Agent Office
+    </div>
+    <i class="divider"></i>
+    <label class="folder"><span data-icon="folder"></span><b id="path">불러오는 중</b>
+      <span data-icon="down"></span><select aria-label="폴더 선택" id="folders"></select>
+    </label>
+    <div class="spacer"></div>
+    <span id="connection" role="status"></span>
+    <button class="icon" id="refresh" title="새로고침" aria-label="새로고침" data-icon="refresh"></button>
+    <i class="divider"></i>
+    <button id="demo" class="control" title="예시 데이터 보기"><span data-icon="flask"></span><span id="mode">데모 보기</span></button>
+    <button class="icon" id="settings" title="설정" aria-label="설정" data-icon="settings"></button>
+  </div>
+</header>
+<main class="shell">
+  <div class="titlebar">
+    <div class="heading"><h1>오피스 현황</h1><span id="total"></span></div>
+    <div class="actions">
+      <label class="control select"><span data-icon="filter"></span><span id="source">모든 도구</span><span data-icon="down"></span>
+        <select aria-label="도구 선택" id="providers"><option value="">모든 도구</option><option>Codex</option><option>Claude Code</option><option>Antigravity</option></select>
+      </label>
+      <div class="segmented">
+        <button id="grid" aria-label="오피스 보기" title="오피스 보기" data-icon="grid"></button>
+        <button id="list" aria-label="직원별 업무 목록" title="직원별 업무 목록"><span data-icon="list"></span><span class="listlabel">직원별 업무</span></button>
+      </div>
+    </div>
+  </div>
+  <div id="notice" role="alert" hidden></div>
+  <div class="layout">
+    <aside>
+      <section class="panel summary">
+        <h2><span data-icon="users"></span>직원 현황<button class="link" id="all">전체 보기</button></h2>
+        <div id="stats"></div>
+      </section>
+      <section class="panel feed">
+        <h2><span data-icon="pulse"></span>최근 활동<span class="spacer"></span><button class="icon" id="expand" aria-label="활동 전체 보기" title="활동 전체 보기" data-icon="expand"></button></h2>
+        <div id="activity"></div>
+      </section>
+    </aside>
+    <div><div id="rooms" aria-label="부서 목록"></div>
+    <footer id="stamp"></footer></div>
+  </div>
+</main>
+<dialog id="modal"><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*GRAPHICS*/
+/*APP*/</script>
+</body></html>
